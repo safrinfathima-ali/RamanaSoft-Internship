@@ -1,0 +1,34 @@
+#TOPIC: DICTIONARIES
+  
+user = {
+    "id": 101,
+    "name": "Ravi",
+    "email": "ravi@x.com",
+    "age": 28,
+    "is_active": True
+}
+
+print(user["name"])           # "Ravi"
+print(user.get("phone"))      # None (safe — no crash if missing)
+
+user["age"] = 29              # update existing
+user["phone"] = "9999999999"  # add new key
+
+del user["phone"]             # remove key
+age = user.pop("age")         # remove & return value
+
+  #TOPIC:WHILE LOOP
+
+attempts = 0
+max_attempts = 3
+success = False
+
+while attempts < max_attempts and not success:
+    attempts += 1
+    print(f"Attempt {attempts}...")
+    # success = call_api()   # real API call here
+    success = (attempts == 2)  # simulate success on 2nd try
+
+print("Done" if success else "Failed after retries")
+    
+    
