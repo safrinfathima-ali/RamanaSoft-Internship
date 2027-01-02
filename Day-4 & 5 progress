@@ -1,0 +1,220 @@
+# PYTHON PRACTICE QUESTIONS & ANSWERS
+
+## PART 1: VARIABLES AND DATA TYPES
+
+### Q1. Create variables for a product's name, price, quantity, and whether it's in stock. Print each and its type.
+
+```python
+product_name = "Laptop"
+price = 50000.45
+quantity = 4
+in_stock = True
+
+print(type(product_name), "Product name:", product_name)
+print(type(price), "Price:", str(price))
+print(type(quantity), "Quantity:", str(quantity))
+print(type(in_stock), "In Stock:", str(in_stock))
+```
+
+### Q2. What is the difference between int and float? Give a real example of when you'd use each.
+
+**Answer:**
+
+- Integer (`int`): Whole numbers, such as 16, -47, 823768. Used for quantities or counting items.
+- Float (`float`): Numbers with decimal points, such as 45.68. Used for prices or measurements.
+
+```python
+quantity_value = int(5)
+price_value = float(71879.778)
+
+print("This is integer:", quantity_value)
+print("This is float:", price_value)
+```
+
+### Q3. Assign x = 10, then reassign x = "ten". Is this allowed in Python? Why?
+
+**Answer:** Yes, Python allows changing a variable's data type because it is dynamically typed. The second assignment overwrites the first value.
+
+```python
+x = 10
+x = "ten"
+print(x)
+```
+
+### Q4. Write code to swap the values of two variables a and b without a third variable.
+
+```python
+a = 10
+b = 20
+
+a, b = b, a
+
+print("a:", a)
+print("b:", b)
+```
+
+### Q5. Write code to swap the values of two variables a and b with a third variable.
+
+```python
+a = 10
+b = 20
+
+temp = a
+a = b
+b = temp
+
+print("a:", a)
+print("b:", b)
+```
+
+### Q6. What happens if you use a variable before assigning it? Write a small example.
+
+**Answer:** Python raises a NameError because the variable has not been assigned a value.
+
+```python
+b = 65
+print(a + b)
+```
+
+### Q7. Create variables for a user's name (str), age (int), balance (float), and active status (bool). Print a formatted message using all four.
+
+```python
+user_name = str(input("Name: "))
+user_age = int(input("Age: "))
+user_balance = float(input("Balance: "))
+user_active_status = input("Active (True/False): ").lower() == "true"
+
+print("Name:", user_name)
+print("Age:", user_age)
+print("Balance:", user_balance)
+print("Status:", user_active_status)
+```
+
+### Q8. Store a product name and price, then calculate and print the total for 3 units.
+
+```python
+product_name = "Water Bottle"
+product_price = 20
+
+print("Product name:", product_name)
+print("Total:", product_price * 3)
+```
+
+### Q9. Create a variable temperature = 36.6. Print it as an integer and as a string.
+
+```python
+temperature = 36.6
+
+print("Var as integer:", int(temperature))
+print("Var as string:", str(temperature))
+```
+
+### Q10. Assign is_logged_in = True. Reassign it to False and print both states with a message.
+
+```python
+is_logged_in = True
+print("Initial status:", is_logged_in)
+
+is_logged_in = False
+print("Updated status:", is_logged_in)
+```
+
+### Q11. Create variables for a rectangle's length and width, then compute and print its area and perimeter.
+
+```python
+rectangle_length = 15
+rectangle_width = 7
+
+area_of_rectangle = rectangle_length * rectangle_width
+perimeter_of_rectangle = 2 * (rectangle_length + rectangle_width)
+
+print("Area of rectangle:", area_of_rectangle)
+print("Perimeter of rectangle:", perimeter_of_rectangle)
+```
+
+---
+
+## PART 2: WORKING WITH STRINGS
+
+### Q1. Create a string " Hello World " and print it after removing extra spaces and converting to uppercase.
+
+```python
+var = " Hello World"
+print(var.strip().upper())
+```
+
+### Q2. Split "apple,banana,mango" into a list and print the second item.
+
+```python
+items = "apple,banana,mango"
+print(items.split(",")[1])
+```
+
+### Q3. Check if "@" exists in "ravi@example.com" and print the result.
+
+```python
+email = "ravi@example.com"
+
+if "@" in email:
+    print("@ exists")
+else:
+    print("@ doesn't exist")
+```
+
+### Q4. Replace "error" with "warning" in "error: file not found".
+
+```python
+text = "error: file not found"
+print(text.replace("error", "warning"))
+```
+
+### Q5. Slice "INV-2024-001" to print only "2024".
+
+```python
+var = "INV-2024-001"
+print(var[4:8])
+```
+
+### Q6. Take a user's full name as input, strip spaces, split into first and last name, and print both.
+
+```python
+user_input = input("Enter Your Name: ")
+name_parts = user_input.strip().split()
+
+print("First name:", name_parts[0])
+print("Last name:", name_parts[1])
+```
+
+### Q7. Given email = "RAVI@GMAIL.COM", convert to lowercase and check if it ends with ".com".
+
+```python
+email = "RAVI@GMAIL.COM"
+print(email.lower().endswith(".com"))
+```
+
+### Q8. Create a string "python" and print its first character, last character, and length.
+
+```python
+my_string = "python"
+
+print("First Character:", my_string[0])
+print("Last Character:", my_string[-1])
+print("Length:", len(my_string))
+```
+
+### Q9. Join the list ["2024", "01", "15"] with "-" to form a date string.
+
+```python
+join_list = ["2024", "01", "15"]
+print("Date String:", "-".join(join_list))
+```
+
+### Q10. Given "user_ravi_28", split by "_" and print the name and age parts separately.
+
+```python
+given = "user_ravi_28"
+given_part = given.split("_")
+
+print("Name:", given_part[1])
+print("Age:", given_part[2])
+```
